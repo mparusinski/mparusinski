@@ -12,7 +12,8 @@ Recently I have taken a fondness in the declarative and reproducible linux based
 
 #### 👷 Check out what I'm currently working on
 
-- [mparusinski/nix-config](https://github.com/mparusinski/nix-config) -  (6 days ago)
+- [mparusinski/mparusinski.github.io](https://github.com/mparusinski/mparusinski.github.io) -  (2 days ago)
+- [mparusinski/nix-config](https://github.com/mparusinski/nix-config) -  (1 week ago)
 - [mparusinski/mparusinski.github.io-old](https://github.com/mparusinski/mparusinski.github.io-old) -  (1 month ago)
 - [mparusinski/whiff](https://github.com/mparusinski/whiff) - Whiff: a touch implementation in rust (9 months ago)
 - [mparusinski/arch-update-notifier](https://github.com/mparusinski/arch-update-notifier) - Notification via email for updates on Archlinux (11 months ago)
@@ -31,11 +32,11 @@ Recently I have taken a fondness in the declarative and reproducible linux based
 
 #### 📜 My recent blog posts
 
-- [A Kennel in Blender](https://michal.parusinski.me/2026/10/02/a-kennel-in-blender/) (2 months ago)
-- [Choosing WordPress over Hugo](https://michal.parusinski.me/2026/09/03/choosing-wordpress-over-hugo/) (3 months ago)
-- [Managing secrets in Nix using Agenix](https://michal.parusinski.me/2025/10/25/managing-secrets-in-nix-using-agenix/) (1 year ago)
-- [Switching systemd-boot to GRUB on Archlinux](https://michal.parusinski.me/2025/08/14/swap-systemd-boot-with-grub/) (1 year ago)
-- [Switching between High DPI and Low DPI in XMonad](https://michal.parusinski.me/2025/03/05/switching-between-high-low-dpi/) (2 years ago)
+- [A Kennel in Blender](https://michal.parusinski.me/a-kennel-in-blender.html) (2 months ago)
+- [Switching systemd-boot to GRUB on Archlinux](https://michal.parusinski.me/swap-systemd-boot-with-grub.html) (1 year ago)
+- [Switching between High DPI and Low DPI in XMonad](https://michal.parusinski.me/switching-between-high-low-dpi.html) (2 years ago)
+- [Managing databases users using nix](https://michal.parusinski.me/manage-db-users-with-nix.html) (2 years ago)
+- [Publishing a pelican website using nix](https://michal.parusinski.me/publish-website-using-nix.html) (2 years ago)
 
 #### 📓 Gists I wrote
 
