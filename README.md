@@ -42,7 +42,7 @@ Recently I have taken a fondness in the declarative and reproducible linux based
 
 #### 🔨 My recent Pull Requests
 
-- [Enable use of HiDPI pixmaps by QT](https://github.com/keepassxreboot/keepassxc/pull/2702) on [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) (7 years ago)
+- [Enable use of HiDPI pixmaps by QT](https://github.com/keepassxreboot/keepassxc/pull/2702) on [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) (8 years ago)
 - [Aligning vertically the loading screen (Generating page) to improve eye candy](https://github.com/hoelzro/harbour-sudoku/pull/22) on [hoelzro/harbour-sudoku](https://github.com/hoelzro/harbour-sudoku) (12 years ago)
 
 #### ⭐ Recent Stars
